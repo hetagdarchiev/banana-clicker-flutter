@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#bdeeea">
+  <title>Banana Bay · Банановый кликер</title>
+  <meta name="description" content="Собирай бананы, развивай плантации и открывай новые уровни в Banana Bay.">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI4IiBmaWxsPSIjMTc1ODQyIi8+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDI9IjEwMCUiIHkyPSIxMDAlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmMzkxIi8+PHN0b3Agb2Zmc2V0PSIuNTQiIHN0b3AtY29sb3I9IiNmZmQ4M2QiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmMmE5MWQiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHBhdGggZD0iTTE5IDI5QzE4IDY2IDUxIDkxIDg5IDU1UTEwMyA0MCAxMDMgMjRMMTEwIDI3QzExNiA3MiA4MiAxMDcgNDggOThDMjIgOTIgOSA2NiAxMyAzMloiIGZpbGw9InVybCgjZykiIHN0cm9rZT0iI2I3N2MxZSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KPHBhdGggZD0iTTI0IDUxQzMxIDk2IDgzIDEwMSAxMDQgNDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZjZiNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTEwMyAyN1YxNUwxMTAgMTNMMTEyIDI3WiIgZmlsbD0iI2FiZDg3MCIvPjxwYXRoIGQ9Ik0xMiAzMUwxOSAyOCIgc3Ryb2tlPSIjYWM2YzI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS13aWR0aD0iNSIvPjwvc3ZnPgo=">
+  <style>
+    html,body {width:100%;height:100%;margin:0;background:#eaf5d7}
+    #start{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:linear-gradient(170deg,#bdeeea 10%,#eaf9da 66%,#fff2cb);color:#175842;font:600 16px system-ui, sans-serif}
+    #start img{margin:0 auto 18px;width:78px;border-radius:20px;box-shadow:0 12px 28px #17584226}
+    #start strong{font:900 20px system-ui, sans-serif;letter-spacing:3px}
+    #status{font:500 14px/1.5 system-ui,sans-serif;max-width:290px;margin:6px auto 0}
+  </style>
+</head>
+<body>
+  <div id="start" role="status"><img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI4IiBmaWxsPSIjMTc1ODQyIi8+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDI9IjEwMCUiIHkyPSIxMDAlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmMzkxIi8+PHN0b3Agb2Zmc2V0PSIuNTQiIHN0b3AtY29sb3I9IiNmZmQ4M2QiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmMmE5MWQiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHBhdGggZD0iTTE5IDI5QzE4IDY2IDUxIDkxIDg5IDU1UTEwMyA0MCAxMDMgMjRMMTEwIDI3QzExNiA3MiA4MiAxMDcgNDggOThDMjIgOTIgOSA2NiAxMyAzMloiIGZpbGw9InVybCgjZykiIHN0cm9rZT0iI2I3N2MxZSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KPHBhdGggZD0iTTI0IDUxQzMxIDk2IDgzIDEwMSAxMDQgNDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZjZiNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTEwMyAyN1YxNUwxMTAgMTNMMTEyIDI3WiIgZmlsbD0iI2FiZDg3MCIvPjxwYXRoIGQ9Ik0xMiAzMUwxOSAyOCIgc3Ryb2tlPSIjYWM2YzI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS13aWR0aD0iNSIvPjwvc3ZnPgo="><strong>BANANA BAY</strong><span id="status">Загрузка игры…</span></div>
+  <script>
+    window.addEventListener("flutter-first-frame",()=>document.getElementById("start")?.remove(),{once:true});
+    const gameLoadError = (reason) => {
+      const tip=document.getElementById("status");
+      if(tip) tip.textContent="Не удалось загрузить игру. Открой эту страницу в актуальной версии Chrome или Edge.";
+      console.error(reason);
+    };
+  </script>
+  <script src="flutter_bootstrap.js" defer onerror="gameLoadError(event)"></script>
+</body>
+</html>
